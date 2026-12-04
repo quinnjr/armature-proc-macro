@@ -1,6 +1,6 @@
 [package]
 name = "armature-proc-macro"
-version = "0.8.0"
+version = "0.8.1"
 edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
@@ -30,10 +30,10 @@ regex-syntax = "0.8"
 
 [dev-dependencies]
 cargo-husky = { version = "1.5", default-features = false, features = ["user-hooks"] }
-armature-core = { version = "0.12" }
+armature-core = { version = "0.14" }
 # Runtime for the `#[derive(Validate)]` tests (the published crate; it
 # depends on the published macro, but the tests use this crate's derive).
-armature-validation = "0.7"
+armature-validation = "0.9"
 async-trait = "0.1"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
