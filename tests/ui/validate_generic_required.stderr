@@ -13,8 +13,6 @@ note: required for `T` to implement `<Named<T> as Validate>::validate::__Armatur
   |
 5 | #[derive(Validate)]
   |          ^^^^^^^^ type parameter would need to implement `<Named<T> as Validate>::validate::__ArmatureRequiredStr`
-  = help: consider manually implementing `<Named<T> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-  = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
   = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 help: consider restricting type parameter `T` with trait `AsRef`
   |
@@ -41,8 +39,6 @@ note: required for `Wrapper<T>` to implement `<Wrapped<T> as Validate>::validate
    |
 15 | #[derive(Validate)]
    |          ^^^^^^^^ type parameter would need to implement `<Wrapped<T> as Validate>::validate::__ArmatureRequiredStr`
-   = help: consider manually implementing `<Wrapped<T> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-   = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
    = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 
 error[E0277]: `#[validate(required)]` on an `Option` of `N<T>` needs `N<T>: AsRef<str>`
@@ -65,8 +61,6 @@ note: required for `N<T>` to implement `<HiddenByMacro<T> as Validate>::validate
    |
 30 | #[derive(Validate)]
    |          ^^^^^^^^ type parameter would need to implement `<HiddenByMacro<T> as Validate>::validate::__ArmatureRequiredStr`
-   = help: consider manually implementing `<HiddenByMacro<T> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-   = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
    = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 
 error[E0277]: `#[validate(required)]` on an `Option` of `SelfUnderPredicate<'_>` needs `SelfUnderPredicate<'_>: AsRef<str>`
@@ -89,8 +83,6 @@ note: required for `SelfUnderPredicate<'_>` to implement `<SelfUnderPredicate<'a
    |
 38 | #[derive(Validate)]
    |          ^^^^^^^^ type parameter would need to implement `<SelfUnderPredicate<'a> as Validate>::validate::__ArmatureRequiredStr`
-   = help: consider manually implementing `<SelfUnderPredicate<'a> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-   = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
    = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 
 error[E0277]: `#[validate(required)]` on an `Option` of `m::Vec<T>` needs `m::Vec<T>: AsRef<str>`
@@ -113,8 +105,6 @@ note: required for `m::Vec<T>` to implement `<LookalikeContainer<T> as Validate>
    |
 54 | #[derive(Validate)]
    |          ^^^^^^^^ type parameter would need to implement `<LookalikeContainer<T> as Validate>::validate::__ArmatureRequiredStr`
-   = help: consider manually implementing `<LookalikeContainer<T> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-   = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
    = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 
 error[E0277]: `#[validate(required)]` on an `Option` of `BTreeSet<SelfSetUnderPredicate<'_>>` needs `BTreeSet<SelfSetUnderPredicate<'_>>: AsRef<str>`
@@ -133,8 +123,6 @@ note: required for `BTreeSet<SelfSetUnderPredicate<'_>>` to implement `<SelfSetU
    |
 65 | #[derive(Validate)]
    |          ^^^^^^^^ type parameter would need to implement `<SelfSetUnderPredicate<'a> as Validate>::validate::__ArmatureRequiredStr`
-   = help: consider manually implementing `<SelfSetUnderPredicate<'a> as Validate>::validate::__ArmatureRequiredStr` to avoid undesired bounds caused by "imperfect derives"
-   = note: to learn more, visit <https://github.com/rust-lang/rust/issues/26925>
    = note: this error originates in the derive macro `Validate` (in Nightly builds, run with -Z macro-backtrace for more info)
 
 error[E0308]: mismatched types
