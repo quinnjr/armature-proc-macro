@@ -9,6 +9,12 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-04
+
+### Changed
+
+- The test-only dependencies now require `armature-core` 0.14, `armature-validation` 0.9; the older ones pulled `chrono` (unmaintained, RUSTSEC-2026-0543) into any workspace building these tests. No change to the published crate.
+
 ## [0.8.0] - 2026-12-04
 
 ### Changed
